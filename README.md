@@ -1,6 +1,6 @@
 # Hi, I'm Umair Ali 👋
-**DevOps Engineer** based in Delhi NCR, India
-3+ years building CI/CD pipelines, cloud infrastructure, and observability stacks.
+**Software Engineer** based in Delhi NCR, India
+4+ years building CI/CD pipelines, cloud infrastructure, and observability stacks.
 
 🌐 Portfolio: [iumairali.vercel.app](https://iumairali.vercel.app)
 
@@ -32,7 +32,6 @@
 ---
 
 ## 📜 Certifications
-- AWS Certified Solutions Architect – Associate
 - Google Cloud – Generative AI Fundamentals (Google Cloud Skills Boost, June 2026)
 
 ---
